@@ -55,5 +55,16 @@
 				"79bb00"
 			]
 		}
+	},
+	"othercolors":{
+		"name":"SERV-CHAN Modules",
+		"col":1,
+		"colors":{
+			"serv-chan":"4e4545",
+			"bee":"ffa91a",
+			"emotionalcomfort":"ff7bd8",
+			"systemclock":"0040d5",
+			"camerafeed":"df9b00"
+		}
 	}
 }
