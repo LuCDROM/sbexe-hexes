@@ -58,7 +58,7 @@
 	},
 	"othercolors":{
 		"name":"SERV-CHAN Modules",
-		"col":1,
+		"col":2,
 		"colors":{
 			"serv-chan":"4e4545",
 			"bee":"ffa91a",
