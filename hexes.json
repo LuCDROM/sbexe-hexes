@@ -7,8 +7,8 @@
 			"kiki":"912dff",
 			"zach":"ff1492",
 			"luke":"bc0000",
-			"TE":"79bb00",
-			"PA":"2eb8ae"
+			"te":"79bb00",
+			"pa":"2eb8ae"
 		}
 	},
 	"sprites":{
@@ -23,15 +23,15 @@
 		"name":"sburb.EXE Shirt Symbols",
 		"col":1,
 		"colors":{
-			"abby":[
+			"cucurbita":[
 				"9fe348",
 				"ff7724"
 			],
-			"kiki":"912dff",
-			"zach":"ff2667",
-			"luke":"ba0000",
-			"TE":"79bb00",
-			"PA":"2eb8ae"
+			"cat":"912dff",
+			"z":"ff2667",
+			"right hand":"ba0000",
+			"pyramid":"79bb00",
+			"pony":"2eb8ae"
 		}
 	},
   "spritecolors":{
@@ -50,13 +50,13 @@
 				"2bff00",
 				"232323"
 			],
-			"TE's glasses":[
+			"te's glasses":[
 				"a0f700",
 				"79bb00"
 			]
 		}
 	},
-	"othercolors":{
+	"servchanmodules":{
 		"name":"SERV-CHAN Modules",
 		"col":2,
 		"colors":{
