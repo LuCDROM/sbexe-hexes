@@ -51,7 +51,7 @@ h1 {
   justify-content: center;
   gap: 15px;
 
-  max-width: calc((150px + 10px) * 8);
+  max-width: calc((150px + 10px) * 6);
   margin: auto;
   padding: 10px;
 }
@@ -79,7 +79,7 @@ h2:target {
 .sectionWrap {
   display: flex;
   flex-wrap: wrap;
-  max-width: calc((150px + 10px) * 4);
+  max-width: calc((150px + 10px) * 3);
   gap: 10px;
   justify-content: center;
   align-content: flex-start;
